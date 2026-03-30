@@ -1,8 +1,8 @@
 mkdocs-markdownextradata-plugin==0.2.5
-mkdocs-include-markdown-plugin==6.0.3
+mkdocs-include-markdown-plugin==7.1.8
 mkdocs-kroki-plugin==0.6.1
 mkdocs-minify-plugin==0.7.1
 mkdocs-redirects==1.2.1
 mkdocs-material==9.5.10
 pygments==2.16.1
-pymdown-extensions==10.3.1
+pymdown-extensions==10.16.1
